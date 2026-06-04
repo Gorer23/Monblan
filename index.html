@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monblan Project — Photo Gallery</title>
+    <meta name="description"
+        content="Monblan Project photo gallery with responsive layout, date filtering and modern UI.">
+    <meta name="keywords" content="gallery, photos, portfolio, responsive, grid, tiles, rows">
+    <meta name="author" content="Monblan Project">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/air-datepicker@3.5.3/air-datepicker.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.webp">
+</head>
+
+<body>
+    <header class="profile-header">
+        <div class="profile-header__container">
+            <div class="profile-header__avatar">
+                <img src="images/logo.webp" alt="Avatar">
+            </div>
+            <div class="profile-header__info">
+                <div class="profile-header__top">
+                    <h1 class="profile-header__title">
+                        monblanproject
+                    </h1>
+                    <div class="profile-header__date">
+                        Start on 17-02-2016
+                    </div>
+                </div>
+                <div class="profile-header__stats">
+                    <div class="profile-header__stat">
+                        <span>870</span>
+                        posts
+                    </div>
+                    <div class="profile-header__stat">
+                        <span>11,787</span>
+                        followers
+                    </div>
+                    <div class="profile-header__stat">
+                        <span>112</span>
+                        following
+                    </div>
+                </div>
+                <div class="toolbar-date">
+                    <span class="toolbar-date__label">
+                        Date
+                    </span>
+                    <div class="datepicker-box_group">
+                        <div class="datepicker-box">
+                            <input type="text" class="datepicker-input" placeholder="from" readonly>
+                            <button class="datepicker-action" aria-label="Clear date">
+                                <img src="images/close.svg" alt="">
+                            </button>
+                            <button class="datepicker-action" aria-label="Open calendar">
+                                <img src="images/calendar.svg" alt="">
+                            </button>
+                        </div>
+                        <div class="datepicker-box">
+                            <input type="text" class="datepicker-input" placeholder="09_08_2016" readonly>
+                            <button class="datepicker-action" aria-label="Clear date">
+                                <img src="images/close.svg" alt="">
+                            </button>
+                            <button class="datepicker-action" aria-label="Open calendar">
+                                <img src="images/calendar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="gallery-page">
+        <section class="gallery-section">
+            <div class="gallery-section__container">
+                <div class="gallery-section__top">
+                    <nav class="gallery-view">
+                        <button type="button" class="gallery-view__button gallery-view__button--active"
+                            aria-label="List view">
+                            <img src="images/column.svg" alt="List">
+                        </button>
+                        <button type="button" class="gallery-view__button" aria-label="Grid view">
+                            <img src="images/row.svg" alt="Grid">
+                        </button>
+                    </nav>
+                </div>
+                <div class="gallery-list">
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-1.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-2.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-3.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-4.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-5.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-6.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-7.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="images/gallery-8.webp" alt="">
+                        </div>
+                        <div class="gallery-item__content">
+                            <div class="gallery-item__stats">
+                                <h3 class="gallery-item__title">
+                                    Today
+                                </h3>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        128
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        31
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__date">
+                                <p>9-08-2016</p>
+                                <div class="gallery-item__meta">
+                                    <span class="gallery-item__likes">
+                                        67
+                                    </span>
+                                    <span class="gallery-item__comments">
+                                        22
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gallery-item__info">
+                                <h4>Image upload</h4>
+                                <p>11-04-2016</p>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="gallery-load-more">
+                        <button type="button" class="load-more-button" aria-label="Load more posts">
+                            Load more
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/air-datepicker@3.5.3/air-datepicker.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
